@@ -1,0 +1,12 @@
+{
+  "name": "Detector de notas",
+  "short_name": "Notas",
+  "description": "Mostra na hora a nota que está soando, com acordes, como tocar e afinador.",
+  "lang": "pt-BR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#3b1416",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
